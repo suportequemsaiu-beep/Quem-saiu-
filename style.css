@@ -111,7 +111,6 @@
   .progresso-trilho { height: 6px; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
   .progresso-barra { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg,#0ea5e9,#38bdf8); transition: width .35s ease; }
   .progresso-texto { font-size: 12px; color: #475569; margin: 8px 0 0; text-align: center; font-weight: 600; }
-  .dica-arquivo { font-size: 11.5px; color: #64748b; line-height: 1.5; margin: 10px 2px 0; }
   .convite-app { display: none; background: #142033; border: 1px solid #1e3a5f; border-radius: 14px; padding: 15px; margin-bottom: 12px; }
   .convite-app h4 { margin: 0 0 5px; font-size: 13px; color: #a5b4fc; }
   .convite-app p { margin: 0 0 11px; font-size: 12.5px; color: #94a3b8; line-height: 1.55; }
@@ -130,8 +129,6 @@
   .aviso-rapido { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 8px); z-index: 50; width: max-content; max-width: calc(100% - 32px); padding: 7px 16px; border-radius: 999px; background: #0f172a; color: #e2e8f0; border: 1px solid #3b4157; font-size: 12.5px; font-weight: 500; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; box-shadow: 0 4px 14px rgba(0,0,0,.3); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
   .aviso-rapido.visivel { opacity: 1; transform: translate(-50%, 0); }
   @media (prefers-reduced-motion: reduce) { .aviso-rapido { transition: none; } }
-  .card-lista .dica-arquivo { margin: 14px 4px 0; text-align: center; font-size: 12.5px; color: #94a3b8; }
-  .card-lista .dica-arquivo b { color: #e2e8f0; }
   .card-lista .status-import { color: #94a3b8; margin-top: 14px; }
   .card-lista .progresso-trilho { background: #2b3042; }
   .card-lista .progresso-texto { color: #94a3b8; }
@@ -359,8 +356,6 @@
   .card-lista #blocoAviso .aviso-texto, .card-lista #blocoAviso .aviso-nota { font-size: 13.5px; margin: 6px 0 0; }
   .card-lista .botao-ativar-aviso { margin-top: 12px; }
   .card-lista .expansivel { margin-top: 16px; }
-  .dica-arquivo[hidden] { display: none; }
-  .card-lista .dica-arquivo { text-align: left; font-size: 13.5px; margin: 16px 2px 0; }
   /* O aviso agora fica no fim do passo a passo (fundo claro): cores próprias, botão principal da tela */
   .ja-pedi-feito #blocoAviso { margin: 16px 0 0; padding: 16px 0 0; background: none; border: none; border-top: 1px solid #e2e8f0; border-radius: 0; text-align: center; }
   .ja-pedi-feito #blocoAviso .aviso-titulo { font-size: 15px; font-weight: 700; color: #0f172a; }

@@ -324,8 +324,8 @@ organizado" para os detalhes.
     `<details>` e copie o texto igual para o JSON-LD.
   - ~~Bloco "O que vale saber antes de começar" na home~~ — **removido em 27/out/2026 por
     decisão da dona do site.** Os mesmos avisos continuam na Ajuda ("Quantas listas ficam
-    guardadas?", "Funciona no iPhone?"), na política de privacidade, no `llms.txt`, na dica ao
-    lado do botão de importar e no aviso de arquivo mais antigo.
+    guardadas?", "Funciona no iPhone?"), na política de privacidade, no `llms.txt` e no aviso de arquivo mais antigo
+    (a dica ao lado do botão de importar saiu em 29/nov/2026).
   - Abas do resultado explicam o que mostram; o botão de apagar diz o que remove;
     o status com 1 lista pede um arquivo mais novo.
   - **Aviso de arquivo mais antigo:** o app compara as duas listas mais recentes
@@ -863,3 +863,13 @@ Vem da ESPECIFICAÇÃO PARA O CLAUDE CODE (sessão de estratégia). Tudo atrás 
   `.com-passos .etapas .passo-etapa.so-computador { display: block; }` mostrava esse passo sempre.
 - Correção: a regra agora só vale para o passo atual (`.so-computador.atual`). No celular nada muda.
 - Teste novo no `tests/passo_a_passo.py` (22b): no computador aparece só um passo por vez. `?v=` atual: `20261129b`.
+- 29/nov/2026: `?v=` atual: `20261129c` (ver a seção abaixo).
+
+## Dica "Recentes ou Downloads" removida (29/nov/2026)
+
+- Saiu a frase "Procure em Recentes ou Downloads — o nome começa com instagram- e é o arquivo mais novo. Não precisa
+  descompactar." que aparecia embaixo do "Mandar lista" (só depois do "Já pedi" ou com lista guardada). Decisão do Igor:
+  a orientação fica só no último passo do passo a passo. Saíram junto `#dicaArquivo`, `atualizarDica()`, o CSS
+  `.dica-arquivo` e o teste `tests/dica_arquivo.py`.
+- Consequência aceita: quem volta com lista guardada vê o passo a passo fechado e nenhuma dica embaixo do botão; e o
+  "Não precisa descompactar" não aparece mais em lugar nenhum da tela.
