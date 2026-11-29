@@ -879,3 +879,13 @@ Vem da ESPECIFICAÇÃO PARA O CLAUDE CODE (sessão de estratégia). Tudo atrás 
 - Antes o botão "Já pedi o arquivo ao Instagram" (e a oferta de notificação) aparecia do passo 10 ao 12. Agora aparece **só no
   passo 10 ("Espere o e-mail")**: nos passos 11 e 12 a pessoa já recebeu o e-mail e está com o arquivo, e o botão só poluía.
   Pedido do Igor. Teste: `tests/passo_a_passo.py` (15b–15d). `?v=` atual: `20261129d`.
+
+## Último passo mais limpo (29/nov/2026)
+
+- Celular ("Mande para o Quem Saiu"): o caminho com setas virou 3 passinhos numerados (`<ol class="mini-passos">` dentro
+  do passo; números em círculo lilás `#6d28d9` sobre `#ede9fe`, 5,98:1). A nota saiu da caixa cinza e ficou em texto
+  cinza menor (`#64748b` sobre branco, 4,76:1): "Sem o app instalado? Use o botão Mandar lista lá em cima." Opção A
+  escolhida pelo Igor entre 3 prévias.
+- Computador ("Escolha o arquivo aqui"): agora diz para escolher em Downloads "o arquivo mais recente que começa com
+  instagram-", a pedido do Igor (substitui a dica "Recentes ou Downloads" que saiu).
+- `?v=` atual: `20261129e`.
