@@ -59,6 +59,8 @@ with sync_playwright() as p:
     abrir(pg)
     pg.click("#togglePasso"); pg.wait_for_timeout(300)
     ok("de 12" in pg.inner_text(".passo-contagem"), "22 no computador também são 12 passos (o final muda)")
+    v = etapa_visivel(pg)
+    ok(v == ["Abra o menu"], "22b no computador também aparece só um passo por vez (o de escolher o arquivo não fica embaixo dos outros) | %r" % v)
     for i in range(11):
         pg.click(".passo-proximo"); pg.wait_for_timeout(100)
     v = etapa_visivel(pg)

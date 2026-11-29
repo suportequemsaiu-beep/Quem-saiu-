@@ -855,3 +855,11 @@ Vem da ESPECIFICAÇÃO PARA O CLAUDE CODE (sessão de estratégia). Tudo atrás 
 ## Versão publicada junto (22/nov/2026)
 
 - As três mudanças de 21/nov (cartão de instalar, nomes na lista, ordem das listas) foram publicadas juntas. `?v=` atual: `20261122a`.
+
+## Passo do computador aparecendo embaixo de todos os passos (29/nov/2026)
+
+- Problema (print do Igor): em telas a partir de 900 px, o passo "Escolha o arquivo aqui" aparecia embaixo de **todos** os
+  passos do passo a passo, não só no último. Causa: no bloco `@media (min-width: 900px)` do `style.css`, a regra
+  `.com-passos .etapas .passo-etapa.so-computador { display: block; }` mostrava esse passo sempre.
+- Correção: a regra agora só vale para o passo atual (`.so-computador.atual`). No celular nada muda.
+- Teste novo no `tests/passo_a_passo.py` (22b): no computador aparece só um passo por vez. `?v=` atual: `20261129b`.

@@ -329,7 +329,7 @@
     .passo-etapa.so-celular { display: none; }
     .passo-etapa.so-computador { display: block; }
     .com-passos .etapas .passo-etapa.so-celular { display: none; }
-    .com-passos .etapas .passo-etapa.so-computador { display: block; }
+    .com-passos .etapas .passo-etapa.so-computador.atual { display: block; }
     .card { padding: 26px; }
     .card ol, .card li { font-size: 14px; }
 
