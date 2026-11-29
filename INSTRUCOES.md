@@ -873,3 +873,9 @@ Vem da ESPECIFICAÇÃO PARA O CLAUDE CODE (sessão de estratégia). Tudo atrás 
   `.dica-arquivo` e o teste `tests/dica_arquivo.py`.
 - Consequência aceita: quem volta com lista guardada vê o passo a passo fechado e nenhuma dica embaixo do botão; e o
   "Não precisa descompactar" não aparece mais em lugar nenhum da tela.
+
+## "Já pedi" só no passo "Espere o e-mail" (29/nov/2026)
+
+- Antes o botão "Já pedi o arquivo ao Instagram" (e a oferta de notificação) aparecia do passo 10 ao 12. Agora aparece **só no
+  passo 10 ("Espere o e-mail")**: nos passos 11 e 12 a pessoa já recebeu o e-mail e está com o arquivo, e o botão só poluía.
+  Pedido do Igor. Teste: `tests/passo_a_passo.py` (15b–15d). `?v=` atual: `20261129d`.
